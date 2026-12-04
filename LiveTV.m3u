@@ -79,7 +79,7 @@ https://s6.hopslan.com/vivaX/index.m3u8
 #EXTINF:-1 tvg-id="ORF.1.de" tvg-name="ORF 1" group-title="Live",ORF 1 (IPTV)
 https://s6.hopslan.com/orf11/index.m3u8
 #EXTINF:-1 tvg-id="Servus.TV.Österreich.de" tvg-name="Servus TV Österreich" group-title="Live",Servus TV (IPTV)
-https://s6.hopslan.com/servuz1/index.m3u8
+https://wer.hopslan.com/servuu/index.m3u8
 #EXTINF:-1 tvg-id="ntv.de" tvg-name="ntv" group-title="Live",NTV (IPTV)
 https://s6.hopslan.com/ntvX/index.m3u8
 #EXTINF:-1 tvg-id="WELT.de" tvg-name="WELT" group-title="Live",WELT (IPTV)
