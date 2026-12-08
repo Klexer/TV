@@ -41,17 +41,17 @@ https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
 #EXTINF:-1 tvg-id="Bibel TV" tvg-name="Bibel.TVde" group-title="Live",Bibel TV (IPTV)
 https://bibeltv01.iptv-playoutcenter.de/bibeltv01/bibeltv01.stream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="SAT.1.de" tvg-name="SAT.1" group-title="Live",SAT.1 (IPTV)
-https://wer.hopslan.com/8/index.m3u8
+https://wer.hopslan.com/SAT10/index.m3u8
 #EXTINF:-1 tvg-id="RTL.de" tvg-name="RTL" group-title="Live",RTL (IPTV)
-https://wer.hopslan.com/1/index.m3u8
+https://wer.hopslan.com/RTL0/index.m3u8
 #EXTINF:-1 tvg-id="RTLZWEI.de" tvg-name="RTL ZWEI" group-title="Live",RTL II (IPTV)
-https://wer.hopslan.com/3/index.m3u8
+https://wer.hopslan.com/RTL20/index.m3u8
 #EXTINF:-1 tvg-id="ProSieben.de" tvg-name="ProSieben" group-title="Live",ProSieben (IPTV)
-https://wer.hopslan.com/6/index.m3u8
+https://wer.hopslan.com/PRO70/index.m3u8
 #EXTINF:-1 tvg-id="kabel.eins.de" tvg-name="Kabel Eins" group-title="Live",Kabel Eins (IPTV)
-https://wer.hopslan.com/7/index.m3u8
+https://wer.hopslan.com/KABEL10/index.m3u8
 #EXTINF:-1 tvg-id="VOX.de" tvg-name="VOX" group-title="Live",VOX (IPTV)
-https://wer.hopslan.com/4/index.m3u8
+https://wer.hopslan.com/VOX0/index.m3u8
 #EXTINF:-1 tvg-id="NITRO.de" tvg-name="NITRO" group-title="Live",Nitro (IPTV)
 https://wer.hopslan.com/nitro1/index.m3u8
 #EXTINF:-1 tvg-id="ProSieben.MAXX.de" tvg-name="ProSieben MAXX" group-title="Live",ProSieben MAXX (IPTV)
@@ -59,9 +59,9 @@ https://wer.hopslan.com/pro7maxxX/index.m3u8
 #EXTINF:-1 tvg-id="SAT.1.Gold.de" tvg-name="SAT.1 Gold" group-title="Live",SAT.1 Gold (IPTV)
 https://wer.hopslan.com/goldX/index.m3u8
 #EXTINF:-1 tvg-id="RTLup.de" tvg-name="RTLup" group-title="Live",RTLup (IPTV)
-https://wer.hopslan.com/2/index.m3u8
+https://wer.hopslan.com/RTLup0/index.m3u8
 #EXTINF:-1 tvg-id="VOXup.de" tvg-name="VOXup" group-title="Live",VOXup (IPTV)
-https://wer.hopslan.com/5/index.m3u8
+https://wer.hopslan.com/VOXup0/index.m3u8
 #EXTINF:-1 tvg-id="Tele.5.de" tvg-name="Tele 5" group-title="Live",Tele 5 (IPTV)
 https://wer.hopslan.com/tele5X/index.m3u8
 #EXTINF:-1 tvg-id="sixx.de" tvg-name="sixx" group-title="Live",sixx (IPTV)
