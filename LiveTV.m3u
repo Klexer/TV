@@ -43,21 +43,21 @@ https://bibeltv01.iptv-playoutcenter.de/bibeltv01/bibeltv01.stream_all/playlist.
 #EXTINF:-1 tvg-id="SAT.1.de" tvg-name="SAT.1" group-title="Live",SAT.1 (IPTV)
 https://S2.hopslan.com/SAT10/index.m3u8
 #EXTINF:-1 tvg-id="RTL.de" tvg-name="RTL" group-title="Live",RTL (IPTV)
-https://S2.hopslan.com/RTL0/index.m3u8
+https://S5.hopslan.com/RTL0/index.m3u8
 #EXTINF:-1 tvg-id="RTLZWEI.de" tvg-name="RTL ZWEI" group-title="Live",RTL II (IPTV)
-https://S2.hopslan.com/RTL20/index.m3u8
+https://S5.hopslan.com/RTL20/index.m3u8
 #EXTINF:-1 tvg-id="ProSieben.de" tvg-name="ProSieben" group-title="Live",ProSieben (IPTV)
 https://S2.hopslan.com/PRO70/index.m3u8
 #EXTINF:-1 tvg-id="kabel.eins.de" tvg-name="Kabel Eins" group-title="Live",Kabel Eins (IPTV)
 https://S2.hopslan.com/KABEL10/index.m3u8
 #EXTINF:-1 tvg-id="VOX.de" tvg-name="VOX" group-title="Live",VOX (IPTV)
-https://S2.hopslan.com/VOX0/index.m3u8
+https://S5.hopslan.com/VOX0/index.m3u8
 #EXTINF:-1 tvg-id="NITRO.de" tvg-name="NITRO" group-title="Live",Nitro (IPTV)
 https://S2.hopslan.com/NITRO0/index.m3u8
 #EXTINF:-1 tvg-id="ProSieben.MAXX.de" tvg-name="ProSieben MAXX" group-title="Live",ProSieben MAXX (IPTV)
 https://S2.hopslan.com/PRO7MAXX0/index.m3u8
 #EXTINF:-1 tvg-id="SAT.1.Gold.de" tvg-name="SAT.1 Gold" group-title="Live",SAT.1 Gold (IPTV)
-https://S2.hopslan.com/SAT1GOLD0/index.m3u8
+https://S5.hopslan.com/SAT1GOLD0/index.m3u8
 #EXTINF:-1 tvg-id="RTLup.de" tvg-name="RTLup" group-title="Live",RTLup (IPTV)
 https://S2.hopslan.com/RTLup0/index.m3u8
 #EXTINF:-1 tvg-id="VOXup.de" tvg-name="VOXup" group-title="Live",VOXup (IPTV)
@@ -75,13 +75,13 @@ https://S2.hopslan.com/SUPER0/index.m3u8
 #EXTINF:-1 tvg-id="Disney.Channel.de" tvg-name="Disney Channel" group-title="Live",Disney Channel (IPTV)
 https://S2.hopslan.com/DISNEY0/index.m3u8
 #EXTINF:-1 tvg-id="Comedy.Central.de" tvg-name="Comedy Central" group-title="Live",Comedy Central (IPTV)
-https://S2.hopslan.com/VIVA0/index.m3u8
+https://S5.hopslan.com/VIVA0/index.m3u8
 #EXTINF:-1 tvg-id="ORF.1.de" tvg-name="ORF 1" group-title="Live",ORF 1 (IPTV)
 https://S2.hopslan.com/ORF10/index.m3u8
 #EXTINF:-1 tvg-id="Servus.TV.Österreich.de" tvg-name="Servus TV Österreich" group-title="Live",Servus TV (IPTV)
 https://S2.hopslan.com/SERVUSTV0/index.m3u8
 #EXTINF:-1 tvg-id="ntv.de" tvg-name="ntv" group-title="Live",NTV (IPTV)
-https://S2.hopslan.com/NTV0/index.m3u8
+https://S2.hopslan.com/NTVO/index.m3u8
 #EXTINF:-1 tvg-id="WELT.de" tvg-name="WELT" group-title="Live",WELT (IPTV)
 https://w-live2weltcms.akamaized.net/hls/live/2041019/Welt-LivePGM/index.m3u8
 #EXTINF:-1 tvg-id="BILD.de" tvg-name="BILD" group-title="Live",Bild (IPTV)
