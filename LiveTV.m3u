@@ -41,7 +41,7 @@ https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
 #EXTINF:-1 tvg-id="Bibel TV" tvg-name="Bibel.TVde" group-title="Live",Bibel TV (IPTV)
 https://bibeltv01.iptv-playoutcenter.de/bibeltv01/bibeltv01.stream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="SAT.1.de" tvg-name="SAT.1" group-title="Live",SAT.1 (IPTV)
-https://S2.hopslan.com/SAT10/index.m3u8
+https://S5.hopslan.com/SATP/index.m3u8
 #EXTINF:-1 tvg-id="RTL.de" tvg-name="RTL" group-title="Live",RTL (IPTV)
 https://S5.hopslan.com/RTL0/index.m3u8
 #EXTINF:-1 tvg-id="RTLZWEI.de" tvg-name="RTL ZWEI" group-title="Live",RTL II (IPTV)
