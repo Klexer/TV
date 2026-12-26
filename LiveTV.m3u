@@ -63,11 +63,11 @@ https://s1.hopslan.com/stream/17/index.m3u8
 #EXTINF:-1 tvg-id="VOXup.de" tvg-name="VOXup" group-title="Live",VOXup (IPTV)
 https://s1.hopslan.com/stream/18/index.m3u8
 #EXTINF:-1 tvg-id="Tele.5.de" tvg-name="Tele 5" group-title="Live",Tele 5 (IPTV)
-https://S2.hopslan.com/TELE50/index.m3u8
+https://s1.hopslan.com/stream/10/index.m3u8
 #EXTINF:-1 tvg-id="sixx.de" tvg-name="sixx" group-title="Live",sixx (IPTV)
-https://S2.hopslan.com/SIXX0/index.m3u8
+https://s1.hopslan.com/stream/12/index.m3u8
 #EXTINF:-1 tvg-id="DMAX.de" tvg-name="DMAX" group-title="Live",DMAX (IPTV)
-https://S2.hopslan.com/DMAX0/index.m3u8
+https://s1.hopslan.com/stream/11/index.m3u8
 #EXTINF:-1 tvg-id="TLC.de" tvg-name="TLC" group-title="Live",TLC (IPTV)
 https://S2.hopslan.com/TLC0/index.m3u8
 #EXTINF:-1 tvg-id="SUPER.RTL.de" tvg-name="Super RTL" group-title="Live",Super RTL (IPTV)
