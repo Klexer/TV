@@ -53,9 +53,9 @@ https://s1.hopslan.com/stream/5/index.m3u8
 #EXTINF:-1 tvg-id="VOX.de" tvg-name="VOX" group-title="Live",VOX (IPTV)
 https://S5.hopslan.com/VOX0/index.m3u8
 #EXTINF:-1 tvg-id="NITRO.de" tvg-name="NITRO" group-title="Live",Nitro (IPTV)
-https://S2.hopslan.com/NITRO0/index.m3u8
+https://s1.hopslan.com/stream/7/index.m3u8
 #EXTINF:-1 tvg-id="ProSieben.MAXX.de" tvg-name="ProSieben MAXX" group-title="Live",ProSieben MAXX (IPTV)
-https://S2.hopslan.com/PRO7MAXX0/index.m3u8
+https://s1.hopslan.com/stream/14/index.m3u8
 #EXTINF:-1 tvg-id="SAT.1.Gold.de" tvg-name="SAT.1 Gold" group-title="Live",SAT.1 Gold (IPTV)
 https://S5.hopslan.com/SAT1GOLD0/index.m3u8
 #EXTINF:-1 tvg-id="RTLup.de" tvg-name="RTLup" group-title="Live",RTLup (IPTV)
