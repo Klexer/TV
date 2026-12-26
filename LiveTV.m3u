@@ -69,11 +69,11 @@ https://s1.hopslan.com/stream/12/index.m3u8
 #EXTINF:-1 tvg-id="DMAX.de" tvg-name="DMAX" group-title="Live",DMAX (IPTV)
 https://s1.hopslan.com/stream/11/index.m3u8
 #EXTINF:-1 tvg-id="TLC.de" tvg-name="TLC" group-title="Live",TLC (IPTV)
-https://S2.hopslan.com/TLC0/index.m3u8
+https://s1.hopslan.com/stream/15/index.m3u8
 #EXTINF:-1 tvg-id="SUPER.RTL.de" tvg-name="Super RTL" group-title="Live",Super RTL (IPTV)
-https://S2.hopslan.com/SUPER0/index.m3u8
+https://s1.hopslan.com/stream/13/index.m3u8
 #EXTINF:-1 tvg-id="Disney.Channel.de" tvg-name="Disney Channel" group-title="Live",Disney Channel (IPTV)
-https://S2.hopslan.com/DISNEY0/index.m3u8
+https://s1.hopslan.com/stream/16/index.m3u8
 #EXTINF:-1 tvg-id="Comedy.Central.de" tvg-name="Comedy Central" group-title="Live",Comedy Central (IPTV)
 https://S5.hopslan.com/VIVA0/index.m3u8
 #EXTINF:-1 tvg-id="ORF.1.de" tvg-name="ORF 1" group-title="Live",ORF 1 (IPTV)
